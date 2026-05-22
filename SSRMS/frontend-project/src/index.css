@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Source Sans 3', sans-serif;
+  background-color: #F5F2EB;
+}
+
+.btn-navy {
+  @apply bg-navy text-gold font-semibold px-4 py-2 rounded hover:bg-[#1a3a5c] transition-colors;
+}
+
+.btn-gold {
+  @apply bg-gold text-navy font-semibold px-4 py-2 rounded hover:bg-[#b08e38] transition-colors;
+}
+
+.input-field {
+  @apply w-full border border-[#ccc5b0] rounded px-3 py-2 text-sm text-navy bg-white focus:outline-none focus:border-gold focus:ring-2 focus:ring-gold/20;
+}
+
+.label-field {
+  @apply block text-xs font-semibold uppercase tracking-widest text-navy mb-1;
+}
+
+.form-card {
+  @apply bg-white border border-[#ddd6c4] rounded-lg shadow-sm p-6;
+}
+
+.table-th {
+  @apply bg-navy text-gold text-xs font-semibold uppercase tracking-wider px-4 py-3 text-left;
+}
+
+.table-td {
+  @apply px-4 py-3 text-sm text-navy border-b border-[#ede8dc];
+}
